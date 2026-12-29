@@ -1,0 +1,49 @@
+/* Kreosus: sign-in button and the supporters-only box. */
+.kreosus-button {
+	display: inline-block;
+	box-sizing: border-box;
+	padding: 8px 18px;
+	border-radius: 999px;
+	background: #e61a58;
+	color: #fff !important;
+	font-weight: 700;
+	line-height: 1.5;
+	text-decoration: none !important;
+}
+.kreosus-button:hover,
+.kreosus-button:focus-visible {
+	background: #c3134a;
+}
+.kreosus-button:focus-visible {
+	outline: 2px solid #e61a58;
+	outline-offset: 2px;
+}
+.kreosus-gate {
+	margin: 1.5em 0;
+	padding: 1.25em;
+	border: 1px solid rgba(0, 0, 0, 0.15);
+	border-radius: 12px;
+	text-align: center;
+}
+.kreosus-gate-message {
+	margin: 0 0 0.75em;
+}
+.kreosus-gate-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: center;
+	margin: 0;
+}
+.kreosus-gate-actions .kreosus-login-button {
+	background: transparent;
+	color: #e61a58 !important;
+	box-shadow: inset 0 0 0 2px #e61a58;
+}
+.login .kreosus-login-wrap {
+	margin: 0 0 16px;
+	text-align: center;
+}
+.login .kreosus-login-wrap .kreosus-button {
+	display: block;
+}
