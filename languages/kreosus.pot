@@ -2,25 +2,25 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Kreosus 0.2.1\n"
+"Project-Id-Version: Kreosus 0.2.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/kreosus\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-09T18:46:26+00:00\n"
+"POT-Creation-Date: 2026-12-29T05:57:58+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.7.1\n"
 "X-Domain: kreosus\n"
 
 #. Plugin Name of the plugin
 #. Author of the plugin
-#: includes/class-kreosus-auth.php:457
+#: includes/class-kreosus-auth.php:467
 #: includes/class-kreosus-settings.php:46
-#: includes/class-kreosus-settings.php:296
+#: includes/class-kreosus-settings.php:306
 #: includes/class-kreosus-users.php:54
-#: assets/js/blocks.js:52
+#: assets/js/blocks.js:68
 msgid "Kreosus"
 msgstr ""
 
@@ -59,17 +59,17 @@ msgstr ""
 
 #. translators: %d: the largest number of stages.
 #: includes/class-kreosus-audience.php:87
-#: assets/js/blocks.js:249
+#: assets/js/blocks.js:255
 msgid "A schedule has 1 to %d stages."
 msgstr ""
 
 #: includes/class-kreosus-audience.php:97
-#: assets/js/blocks.js:256
+#: assets/js/blocks.js:262
 msgid "Choose who can read at each stage."
 msgstr ""
 
 #: includes/class-kreosus-audience.php:103
-#: assets/js/blocks.js:260
+#: assets/js/blocks.js:266
 msgid "Choose a tier for each tier stage."
 msgstr ""
 
@@ -79,40 +79,40 @@ msgstr ""
 
 #: includes/class-kreosus-audience.php:110
 #: includes/class-kreosus-audience.php:115
-#: assets/js/blocks.js:246
+#: assets/js/blocks.js:252
 msgid "Each stage has to open the content to more people than the one before: tiers from the highest down, then active supporters, then all supporters, then everyone."
 msgstr ""
 
 #. translators: %d: the largest number of days.
 #: includes/class-kreosus-audience.php:121
-#: assets/js/blocks.js:272
+#: assets/js/blocks.js:278
 msgid "Each stage but the last needs 1 to %d days."
 msgstr ""
 
 #: includes/class-kreosus-audience.php:233
-#: includes/class-kreosus-gate.php:884
-#: includes/class-kreosus-gate.php:894
-#: assets/js/blocks.js:155
+#: includes/class-kreosus-gate.php:910
+#: includes/class-kreosus-gate.php:920
+#: assets/js/blocks.js:161
 msgid "Everyone"
 msgstr ""
 
 #: includes/class-kreosus-audience.php:235
-#: includes/class-kreosus-gate.php:885
-#: includes/class-kreosus-gate.php:892
-#: assets/js/blocks.js:146
-#: assets/js/blocks.js:153
+#: includes/class-kreosus-gate.php:911
+#: includes/class-kreosus-gate.php:918
+#: assets/js/blocks.js:152
+#: assets/js/blocks.js:159
 msgid "Active supporters"
 msgstr ""
 
 #: includes/class-kreosus-audience.php:237
-#: includes/class-kreosus-gate.php:886
-#: assets/js/blocks.js:147
+#: includes/class-kreosus-gate.php:912
+#: assets/js/blocks.js:153
 msgid "All supporters, past ones included"
 msgstr ""
 
 #. translators: 1: who can read, 2: a number of days.
 #: includes/class-kreosus-audience.php:251
-#: assets/js/blocks.js:213
+#: assets/js/blocks.js:219
 msgid "%1$s after %2$d day"
 msgid_plural "%1$s after %2$d days"
 msgstr[0] ""
@@ -120,7 +120,7 @@ msgstr[1] ""
 
 #. translators: list separator between schedule stages.
 #: includes/class-kreosus-audience.php:254
-#: assets/js/blocks.js:219
+#: assets/js/blocks.js:225
 msgid ", then "
 msgstr ""
 
@@ -136,7 +136,7 @@ msgstr ""
 #. translators: %s: a tier name.
 #. translators: %s: a tier name with its amount.
 #: includes/class-kreosus-audience.php:273
-#: assets/js/blocks.js:188
+#: assets/js/blocks.js:194
 msgid "%s or higher"
 msgstr ""
 
@@ -152,127 +152,127 @@ msgstr ""
 msgid "everyone"
 msgstr ""
 
-#: includes/class-kreosus-auth.php:367
+#: includes/class-kreosus-auth.php:377
 msgid "Your account has no email address. Add one below, so you can reset your password and get emails from this site."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:393
+#: includes/class-kreosus-auth.php:403
 msgid "Sign in with Kreosus is not set up on this site yet."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:394
+#: includes/class-kreosus-auth.php:404
 msgid "The sign-in took too long or was started in another browser. Try again."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:395
+#: includes/class-kreosus-auth.php:405
 msgid "You did not allow this site to use your Kreosus account."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:396
+#: includes/class-kreosus-auth.php:406
 msgid "Signing in with Kreosus did not work. Try again in a minute."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:397
+#: includes/class-kreosus-auth.php:407
 msgid "No account on this site is linked to your Kreosus account. Sign in with your password, then link Kreosus on your profile page."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:398
+#: includes/class-kreosus-auth.php:408
 msgid "This Kreosus account is already linked to another account on this site."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:399
+#: includes/class-kreosus-auth.php:409
 msgid "This account cannot sign in on this site."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:412
-#: includes/class-kreosus-auth.php:433
-#: includes/class-kreosus-gate.php:757
-#: includes/class-kreosus-gate.php:761
-#: includes/class-kreosus-settings.php:383
-#: includes/class-kreosus-settings.php:386
+#: includes/class-kreosus-auth.php:422
+#: includes/class-kreosus-auth.php:443
+#: includes/class-kreosus-gate.php:783
+#: includes/class-kreosus-gate.php:787
+#: includes/class-kreosus-settings.php:393
+#: includes/class-kreosus-settings.php:396
 msgid "Sign in with Kreosus"
 msgstr ""
 
-#: includes/class-kreosus-auth.php:438
-#: includes/class-kreosus-auth.php:464
-#: includes/class-kreosus-gate.php:759
+#: includes/class-kreosus-auth.php:448
+#: includes/class-kreosus-auth.php:474
+#: includes/class-kreosus-gate.php:785
 msgid "Link your Kreosus account"
 msgstr ""
 
-#: includes/class-kreosus-auth.php:457
+#: includes/class-kreosus-auth.php:467
 msgid "Kreosus account"
 msgstr ""
 
-#: includes/class-kreosus-auth.php:460
+#: includes/class-kreosus-auth.php:470
 msgid "The Kreosus account was unlinked."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:465
+#: includes/class-kreosus-auth.php:475
 msgid "Linking lets you sign in here with Kreosus and read the posts your support unlocks."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:467
+#: includes/class-kreosus-auth.php:477
 msgid "Not linked."
 msgstr ""
 
 #. translators: %s: the Kreosus username.
-#: includes/class-kreosus-auth.php:476
+#: includes/class-kreosus-auth.php:486
 msgid "Linked to @%s."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:477
+#: includes/class-kreosus-auth.php:487
 msgid "Linked."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:481
+#: includes/class-kreosus-auth.php:491
 msgid "This site is not connected to Kreosus right now, so the support level is not checked."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:485
+#: includes/class-kreosus-auth.php:495
 msgid "Unlink your Kreosus account? You can sign in with your password after that."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:488
+#: includes/class-kreosus-auth.php:498
 msgid "Unlink this Kreosus account? The person can link it again from their profile page."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:490
+#: includes/class-kreosus-auth.php:500
 msgid "Unlink"
 msgstr ""
 
-#: includes/class-kreosus-auth.php:503
+#: includes/class-kreosus-auth.php:513
 msgid "Support level: not checked yet. It is checked when this person signs in or opens a post for supporters."
 msgstr ""
 
 #. translators: %s: a time span such as "5 mins".
-#: includes/class-kreosus-auth.php:506
+#: includes/class-kreosus-auth.php:516
 msgid "%s ago"
 msgstr ""
 
 #. translators: 1: the tier name, 2: when it was checked, such as "5 mins ago".
-#: includes/class-kreosus-auth.php:511
+#: includes/class-kreosus-auth.php:521
 msgid "Supporter, tier %1$s (checked %2$s)."
 msgstr ""
 
 #. translators: %s: when it was checked, such as "5 mins ago".
-#: includes/class-kreosus-auth.php:513
+#: includes/class-kreosus-auth.php:523
 msgid "Supporter (checked %s)."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:516
+#: includes/class-kreosus-auth.php:526
 msgid "This person has to sign in with Kreosus again before the support level can be checked."
 msgstr ""
 
 #. translators: %s: when it was checked, such as "5 mins ago".
-#: includes/class-kreosus-auth.php:519
+#: includes/class-kreosus-auth.php:529
 msgid "Not a supporter (checked %s)."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:529
+#: includes/class-kreosus-auth.php:539
 msgid "You are not signed in."
 msgstr ""
 
-#: includes/class-kreosus-auth.php:559
+#: includes/class-kreosus-auth.php:569
 msgid "You are not allowed to change this user."
 msgstr ""
 
@@ -310,121 +310,121 @@ msgstr ""
 msgid "Connect with Kreosus again to approve this site."
 msgstr ""
 
-#: includes/class-kreosus-embeds.php:254
-#: includes/class-kreosus-gate.php:752
+#: includes/class-kreosus-embeds.php:283
+#: includes/class-kreosus-gate.php:778
 msgid "Support on Kreosus"
 msgstr ""
 
 #. translators: %s: the creator's Kreosus URL name.
-#: includes/class-kreosus-embeds.php:280
+#: includes/class-kreosus-embeds.php:313
 msgid "Support %s on Kreosus"
 msgstr ""
 
 #. translators: %s: the creator's Kreosus URL name.
-#: includes/class-kreosus-embeds.php:305
+#: includes/class-kreosus-embeds.php:339
 msgid "%s on Kreosus"
 msgstr ""
 
 #: includes/class-kreosus-gate.php:340
-#: includes/class-kreosus-gate.php:785
-#: includes/class-kreosus-gate.php:810
+#: includes/class-kreosus-gate.php:811
+#: includes/class-kreosus-gate.php:836
 msgid "This content is for supporters."
 msgstr ""
 
-#: includes/class-kreosus-gate.php:732
+#: includes/class-kreosus-gate.php:758
 msgid "We could not check your Kreosus support right now. Try again in a minute."
 msgstr ""
 
-#: includes/class-kreosus-gate.php:734
+#: includes/class-kreosus-gate.php:760
 msgid "Sign in with Kreosus again to see this content."
 msgstr ""
 
-#: includes/class-kreosus-gate.php:736
+#: includes/class-kreosus-gate.php:762
 msgid "Your current Kreosus support does not include this content."
 msgstr ""
 
 #. translators: %s: a date.
-#: includes/class-kreosus-gate.php:746
+#: includes/class-kreosus-gate.php:772
 msgid "You can read it from %s."
 msgstr ""
 
 #. translators: %s: a tier name.
-#: includes/class-kreosus-gate.php:779
+#: includes/class-kreosus-gate.php:805
 msgid "This content is for supporters at the %s tier or higher."
 msgstr ""
 
-#: includes/class-kreosus-gate.php:783
+#: includes/class-kreosus-gate.php:809
 msgid "This content is for current and past supporters."
 msgstr ""
 
-#: includes/class-kreosus-gate.php:867
+#: includes/class-kreosus-gate.php:893
 msgid "Kreosus supporters"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:887
-#: assets/js/blocks.js:148
+#: includes/class-kreosus-gate.php:913
+#: assets/js/blocks.js:154
 msgid "A schedule"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:890
+#: includes/class-kreosus-gate.php:916
 msgid "Not used"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:891
-#: assets/js/blocks.js:152
+#: includes/class-kreosus-gate.php:917
+#: assets/js/blocks.js:158
 msgid "A tier or higher"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:893
-#: assets/js/blocks.js:154
+#: includes/class-kreosus-gate.php:919
+#: assets/js/blocks.js:160
 msgid "All supporters"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:905
+#: includes/class-kreosus-gate.php:931
 msgid "Who can read this post"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:913
+#: includes/class-kreosus-gate.php:939
 msgid "Schedule"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:914
+#: includes/class-kreosus-gate.php:940
 msgid "Each stage lasts its days, counted from the publish date. The last stage has no end. Each stage opens the post to more people than the one before."
 msgstr ""
 
 #. translators: %d: the stage number, from 1.
-#: includes/class-kreosus-gate.php:919
-#: assets/js/blocks.js:309
+#: includes/class-kreosus-gate.php:945
+#: assets/js/blocks.js:315
 msgid "Stage %d"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:920
-#: assets/js/blocks.js:312
-#: assets/js/blocks.js:413
+#: includes/class-kreosus-gate.php:946
+#: assets/js/blocks.js:318
+#: assets/js/blocks.js:419
 msgid "Who can read"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:926
-#: includes/class-kreosus-gate.php:928
-#: assets/js/blocks.js:158
-#: assets/js/blocks.js:321
+#: includes/class-kreosus-gate.php:952
+#: includes/class-kreosus-gate.php:954
+#: assets/js/blocks.js:164
+#: assets/js/blocks.js:327
 msgid "Tier"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:935
+#: includes/class-kreosus-gate.php:961
 msgid "days"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:941
+#: includes/class-kreosus-gate.php:967
 msgid "Teaser for everyone else"
 msgstr ""
 
-#: includes/class-kreosus-gate.php:944
+#: includes/class-kreosus-gate.php:970
 msgid "Without a teaser, the manual excerpt is shown. Titles, teasers and manual excerpts stay public."
 msgstr ""
 
 #. translators: %s: why the schedule was refused.
-#: includes/class-kreosus-gate.php:1012
+#: includes/class-kreosus-gate.php:1037
 msgid "Who can read was not changed: %s"
 msgstr ""
 
@@ -482,9 +482,9 @@ msgid "While new accounts are created on first sign-in, Kreosus asks the support
 msgstr ""
 
 #: includes/class-kreosus-settings.php:115
-#: includes/class-kreosus-settings.php:405
-#: includes/class-kreosus-settings.php:408
-#: includes/class-kreosus-settings.php:482
+#: includes/class-kreosus-settings.php:415
+#: includes/class-kreosus-settings.php:418
+#: includes/class-kreosus-settings.php:492
 msgid "Post sharing"
 msgstr ""
 
@@ -505,7 +505,7 @@ msgid "Kreosus is active, but this site is not connected yet. Connect it so your
 msgstr ""
 
 #: includes/class-kreosus-settings.php:141
-#: includes/class-kreosus-settings.php:361
+#: includes/class-kreosus-settings.php:371
 msgid "Connect with Kreosus"
 msgstr ""
 
@@ -523,221 +523,221 @@ msgstr ""
 msgid "Open Kreosus settings"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:193
-#: assets/js/blocks.js:47
+#: includes/class-kreosus-settings.php:203
+#: assets/js/blocks.js:63
 msgid "Settings"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:230
+#: includes/class-kreosus-settings.php:240
 msgid "Settings saved."
 msgstr ""
 
 #. translators: %s: the reason Kreosus gave.
-#: includes/class-kreosus-settings.php:262
+#: includes/class-kreosus-settings.php:272
 msgid "The connection test failed: %s"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:264
+#: includes/class-kreosus-settings.php:274
 msgid "The connection works."
 msgstr ""
 
 #. translators: %s: the reason Kreosus gave.
-#: includes/class-kreosus-settings.php:275
+#: includes/class-kreosus-settings.php:285
 msgid "The site was disconnected here, but Kreosus could not delete it. Delete it on the Developer Apps page of your Kreosus account. Reason: %s"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:277
+#: includes/class-kreosus-settings.php:287
 msgid "This site is disconnected from Kreosus. Readers stay linked and sign in again after you connect the site again."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:293
+#: includes/class-kreosus-settings.php:303
 msgid "Disconnect this site from Kreosus? Kreosus deletes the site and readers can no longer sign in here until you connect it again."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:301
+#: includes/class-kreosus-settings.php:311
 msgid "The saved connection cannot be read, probably because the security keys in wp-config.php changed. Connect with Kreosus again."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:304
+#: includes/class-kreosus-settings.php:314
 msgid "Status"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:329
+#: includes/class-kreosus-settings.php:339
 msgid "Connection"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:332
+#: includes/class-kreosus-settings.php:342
 msgid "This site is listed among your apps on Kreosus. Deleting it there ends every sign-in here."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:333
+#: includes/class-kreosus-settings.php:343
 msgid "Open Developer Apps on Kreosus"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:336
+#: includes/class-kreosus-settings.php:346
 msgid "Connecting takes you to Kreosus. Sign in with your creator account there and approve this site. Your supporters can then sign in here with their Kreosus account. No API key is needed."
 msgstr ""
 
 #. translators: %s: the creator's name on Kreosus.
-#: includes/class-kreosus-settings.php:342
+#: includes/class-kreosus-settings.php:352
 msgid "Creator: %s"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:347
+#: includes/class-kreosus-settings.php:357
 msgid "This creator has no tiers yet. Posts for active or all supporters still work."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:349
+#: includes/class-kreosus-settings.php:359
 msgid "Tiers, from the lowest amount to the highest:"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:361
+#: includes/class-kreosus-settings.php:371
 msgid "Connect again"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:367
+#: includes/class-kreosus-settings.php:377
 msgid "Test the connection"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:372
+#: includes/class-kreosus-settings.php:382
 msgid "Disconnect"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:377
+#: includes/class-kreosus-settings.php:387
 msgid "Sign-in and post sharing"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:387
+#: includes/class-kreosus-settings.php:397
 msgid "Show the Sign in with Kreosus button on the login page"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:388
+#: includes/class-kreosus-settings.php:398
 msgid "Create an account on this site for a supporter who signs in for the first time"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:389
+#: includes/class-kreosus-settings.php:399
 msgid "When this is off, only people who already linked their Kreosus account from their profile page can sign in with Kreosus. When it is on, Kreosus also asks the supporter to share their email address for the new account."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:394
+#: includes/class-kreosus-settings.php:404
 msgid "Role for new accounts"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:401
+#: includes/class-kreosus-settings.php:411
 msgid "Only roles that cannot write posts or change the site are listed."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:409
+#: includes/class-kreosus-settings.php:419
 msgid "Share published posts to my Kreosus page"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:410
+#: includes/class-kreosus-settings.php:420
 msgid "Share new posts by default"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:411
+#: includes/class-kreosus-settings.php:421
 msgid "Turning sharing on takes you to Kreosus once more, to allow this site to publish posts there. Each post can override the default in its Kreosus supporters box."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:416
+#: includes/class-kreosus-settings.php:426
 msgid "Save"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:430
+#: includes/class-kreosus-settings.php:440
 msgid "OK"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:431
+#: includes/class-kreosus-settings.php:441
 msgid "Needs action"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:432
+#: includes/class-kreosus-settings.php:442
 msgid "Information"
 msgstr ""
 
 #. translators: %s: a link to the creator's Kreosus page.
-#: includes/class-kreosus-settings.php:439
+#: includes/class-kreosus-settings.php:449
 msgid "Connected to %s."
 msgstr ""
 
 #. translators: %s: a date.
-#: includes/class-kreosus-settings.php:444
+#: includes/class-kreosus-settings.php:454
 msgid "Since %s."
 msgstr ""
 
 #. translators: %s: the sign-in address.
-#: includes/class-kreosus-settings.php:447
+#: includes/class-kreosus-settings.php:457
 msgid "Sign-in address: %s"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:448
-#: includes/class-kreosus-settings.php:450
+#: includes/class-kreosus-settings.php:458
+#: includes/class-kreosus-settings.php:460
 msgid "Site"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:450
+#: includes/class-kreosus-settings.php:460
 msgid "Not connected. Choose Connect with Kreosus below."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:456
+#: includes/class-kreosus-settings.php:466
 msgid "Read your creator page and tiers."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:459
+#: includes/class-kreosus-settings.php:469
 msgid "Publish, change and delete the posts it shares."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:462
-#: includes/class-kreosus-settings.php:463
+#: includes/class-kreosus-settings.php:472
+#: includes/class-kreosus-settings.php:473
 msgid "Permissions"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:462
+#: includes/class-kreosus-settings.php:472
 msgid "Not approved yet. Choose Connect again to approve this site on Kreosus."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:467
+#: includes/class-kreosus-settings.php:477
 msgid "Readers cannot sign in with Kreosus until the site is connected."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:469
+#: includes/class-kreosus-settings.php:479
 msgid "The Sign in with Kreosus button shows on the login page."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:471
+#: includes/class-kreosus-settings.php:481
 msgid "The button is hidden on the login page. You can place it on any page with the [kreosus_login] shortcode."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:473
+#: includes/class-kreosus-settings.php:483
 msgid "Sign-in button"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:476
+#: includes/class-kreosus-settings.php:486
 msgid "Off."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:478
+#: includes/class-kreosus-settings.php:488
 msgid "On. New posts are shared unless you turn it off for a post."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:478
+#: includes/class-kreosus-settings.php:488
 msgid "On. Posts are shared only when you turn it on for a post."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:480
+#: includes/class-kreosus-settings.php:490
 msgid "Waiting for your approval on Kreosus. Choose Connect again."
 msgstr ""
 
-#: includes/class-kreosus-settings.php:486
+#: includes/class-kreosus-settings.php:496
 msgid "Linked accounts"
 msgstr ""
 
 #. translators: %s: a link with the number of users.
-#: includes/class-kreosus-settings.php:490
+#: includes/class-kreosus-settings.php:500
 msgid "Linked accounts on this site: %s"
 msgstr ""
 
-#: includes/class-kreosus-settings.php:522
+#: includes/class-kreosus-settings.php:532
 #: includes/class-kreosus-sync.php:538
 msgid "You are not allowed to change these settings."
 msgstr ""
@@ -839,105 +839,105 @@ msgstr ""
 msgid "The creator’s Kreosus URL name."
 msgstr ""
 
-#: assets/js/blocks.js:53
-msgid "Connect the site in Settings > Kreosus, or enter a creator."
-msgstr ""
-
-#: assets/js/blocks.js:60
-msgid "Kreosus support button"
-msgstr ""
-
-#: assets/js/blocks.js:61
-msgid "A button to the creator’s Kreosus page."
-msgstr ""
-
-#: assets/js/blocks.js:70
+#: assets/js/blocks.js:46
 msgid "Language"
 msgstr ""
 
-#: assets/js/blocks.js:73
+#: assets/js/blocks.js:49
 msgid "The page’s language"
 msgstr ""
 
-#: assets/js/blocks.js:90
+#: assets/js/blocks.js:69
+msgid "Connect the site in Settings > Kreosus, or enter a creator."
+msgstr ""
+
+#: assets/js/blocks.js:76
+msgid "Kreosus support button"
+msgstr ""
+
+#: assets/js/blocks.js:77
+msgid "A button to the creator’s Kreosus page."
+msgstr ""
+
+#: assets/js/blocks.js:94
 msgid "Kreosus badge"
 msgstr ""
 
-#: assets/js/blocks.js:91
+#: assets/js/blocks.js:95
 msgid "A small Kreosus badge that links to the creator’s page."
 msgstr ""
 
-#: assets/js/blocks.js:100
+#: assets/js/blocks.js:104
 msgid "Badge shows"
 msgstr ""
 
-#: assets/js/blocks.js:103
+#: assets/js/blocks.js:107
 msgid "Support"
 msgstr ""
 
-#: assets/js/blocks.js:104
+#: assets/js/blocks.js:108
 msgid "Supporter count"
 msgstr ""
 
-#: assets/js/blocks.js:105
+#: assets/js/blocks.js:109
 msgid "Goal"
 msgstr ""
 
-#: assets/js/blocks.js:120
+#: assets/js/blocks.js:125
 msgid "Kreosus creator card"
 msgstr ""
 
-#: assets/js/blocks.js:121
+#: assets/js/blocks.js:126
 msgid "The creator’s Kreosus card, or a public post of theirs."
 msgstr ""
 
-#: assets/js/blocks.js:130
+#: assets/js/blocks.js:135
 msgid "Post id (optional)"
 msgstr ""
 
 #. translators: %s: a tier id.
-#: assets/js/blocks.js:182
+#: assets/js/blocks.js:188
 msgid "Tier %s (not found)"
 msgstr ""
 
 #. translators: %s: what is missing in the schedule.
-#: assets/js/blocks.js:284
+#: assets/js/blocks.js:290
 msgid "Until the schedule is complete, no supporter can read this content: %s"
 msgstr ""
 
-#: assets/js/blocks.js:330
+#: assets/js/blocks.js:336
 msgid "The last stage has no end."
 msgstr ""
 
-#: assets/js/blocks.js:335
+#: assets/js/blocks.js:341
 msgid "Days"
 msgstr ""
 
-#: assets/js/blocks.js:355
+#: assets/js/blocks.js:361
 msgid "Remove this stage"
 msgstr ""
 
-#: assets/js/blocks.js:371
+#: assets/js/blocks.js:377
 msgid "Add a stage"
 msgstr ""
 
-#: assets/js/blocks.js:379
+#: assets/js/blocks.js:385
 msgid "Each stage lasts its days, counted from the publish date. Each stage opens the content to more people than the one before."
 msgstr ""
 
-#: assets/js/blocks.js:387
+#: assets/js/blocks.js:393
 msgid "Supporters only"
 msgstr ""
 
-#: assets/js/blocks.js:388
+#: assets/js/blocks.js:394
 msgid "Blocks inside show only to the Kreosus supporters you choose. Everyone else sees a Support button."
 msgstr ""
 
-#: assets/js/blocks.js:411
+#: assets/js/blocks.js:417
 msgid "Who can see this"
 msgstr ""
 
 #. translators: %s: who can see the content, for example "Active supporters".
-#: assets/js/blocks.js:434
+#: assets/js/blocks.js:440
 msgid "Supporters only: %s"
 msgstr ""

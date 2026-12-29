@@ -4,7 +4,7 @@ Tags: membership, donations, supporters, paywall, login
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.2
+Stable tag: 0.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -22,8 +22,8 @@ Kreosus is a membership and crowdfunding platform for creators. This plugin conn
 = Shortcodes =
 
 * `[kreosus_button creator="name" lang="tr|en"]` shows the support button.
-* `[kreosus_badge creator="name" type="support|supporters|goal"]` shows a badge.
-* `[kreosus_card creator="name" post="123"]` shows the creator card, or a public post.
+* `[kreosus_badge creator="name" type="support|supporters|goal" lang="tr|en"]` shows a badge.
+* `[kreosus_card creator="name" post="123" lang="tr|en"]` shows the creator card, or a public post.
 * `[kreosus_gate tier="tier id|tier name"]...[/kreosus_gate]` shows the enclosed content only to supporters of that tier or a higher one. Without `tier` it is for active supporters. `[kreosus_gate visibility="all_supporters"]` includes past supporters.
 * `[kreosus_login]` shows the Sign in with Kreosus button.
 
@@ -82,6 +82,12 @@ Kreosus terms of use: https://kreosus.com/terms
 Kreosus privacy policy: https://kreosus.com/privacy
 
 == Changelog ==
+
+= 0.2.3 =
+* Turkish: the settings page, the editor and the badge show in Turkish on a Turkish site.
+* The badge and the creator card take a language, like the support button.
+* The button, badge and card blocks keep to the content column of the theme.
+* The choice of who can read a post fits the editor sidebar.
 
 = 0.2.2 =
 * Security hardening: the sign-in callback sanitizes each field it reads, and [kreosus_gate] returns its content through wp_kses.

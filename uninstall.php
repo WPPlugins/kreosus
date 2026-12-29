@@ -9,7 +9,7 @@
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
 if ( ! defined( 'KREOSUS_VERSION' ) ) {
-	define( 'KREOSUS_VERSION', '0.2.2' );
+	define( 'KREOSUS_VERSION', '0.2.3' );
 }
 if ( ! defined( 'KREOSUS_FILE' ) ) {
 	define( 'KREOSUS_FILE', __DIR__ . '/kreosus.php' );

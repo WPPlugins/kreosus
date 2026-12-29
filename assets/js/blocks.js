@@ -40,6 +40,22 @@
 		} );
 	}
 
+	function languageControl( props ) {
+		return el( c.SelectControl, {
+			key: 'lang',
+			label: __( 'Language', 'kreosus' ),
+			value: props.attributes.lang,
+			options: [
+				{ value: '', label: __( 'The page’s language', 'kreosus' ) },
+				{ value: 'tr', label: 'Türkçe' },
+				{ value: 'en', label: 'English' },
+			],
+			onChange: function ( value ) {
+				props.setAttributes( { lang: value } );
+			},
+		} );
+	}
+
 	function preview( name, props, controls ) {
 		return el(
 			'div',
@@ -65,19 +81,7 @@
 		edit: function ( props ) {
 			return preview( 'kreosus/support-button', props, [
 				creatorControl( props ),
-				el( c.SelectControl, {
-					key: 'lang',
-					label: __( 'Language', 'kreosus' ),
-					value: props.attributes.lang,
-					options: [
-						{ value: '', label: __( 'The page’s language', 'kreosus' ) },
-						{ value: 'tr', label: 'Türkçe' },
-						{ value: 'en', label: 'English' },
-					],
-					onChange: function ( value ) {
-						props.setAttributes( { lang: value } );
-					},
-				} ),
+				languageControl( props ),
 			] );
 		},
 		save: function () {
@@ -91,7 +95,7 @@
 		description: __( 'A small Kreosus badge that links to the creator’s page.', 'kreosus' ),
 		category: 'embed',
 		icon: icon,
-		attributes: { creator: { type: 'string', default: '' }, type: { type: 'string', default: 'support' } },
+		attributes: { creator: { type: 'string', default: '' }, type: { type: 'string', default: 'support' }, lang: { type: 'string', default: '' } },
 		edit: function ( props ) {
 			return preview( 'kreosus/badge', props, [
 				creatorControl( props ),
@@ -108,6 +112,7 @@
 						props.setAttributes( { type: value } );
 					},
 				} ),
+				languageControl( props ),
 			] );
 		},
 		save: function () {
@@ -121,7 +126,7 @@
 		description: __( 'The creator’s Kreosus card, or a public post of theirs.', 'kreosus' ),
 		category: 'embed',
 		icon: icon,
-		attributes: { creator: { type: 'string', default: '' }, post: { type: 'string', default: '' } },
+		attributes: { creator: { type: 'string', default: '' }, post: { type: 'string', default: '' }, lang: { type: 'string', default: '' } },
 		edit: function ( props ) {
 			return preview( 'kreosus/creator-card', props, [
 				creatorControl( props ),
@@ -133,6 +138,7 @@
 						props.setAttributes( { post: value.replace( /[^0-9]/g, '' ) } );
 					},
 				} ),
+				languageControl( props ),
 			] );
 		},
 		save: function () {

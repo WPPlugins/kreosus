@@ -929,7 +929,7 @@ final class Kreosus_Gate {
 		<?php endif; ?>
 		<p>
 			<label for="kreosus-gate-visibility"><?php esc_html_e( 'Who can read this post', 'kreosus' ); ?></label>
-			<select id="kreosus-gate-visibility" name="kreosus_visibility" class="widefat" onchange="document.getElementById('kreosus-gate-schedule').hidden=this.value!=='custom'">
+			<select id="kreosus-gate-visibility" name="kreosus_visibility" class="widefat" style="box-sizing:border-box;max-width:100%" onchange="document.getElementById('kreosus-gate-schedule').hidden=this.value!=='custom'">
 				<?php foreach ( $options as $value => $label ) : ?>
 					<option value="<?php echo esc_attr( $value ); ?>" <?php selected( $audience['visibility'], $value ); ?>><?php echo esc_html( $label ); ?></option>
 				<?php endforeach; ?>
@@ -944,13 +944,13 @@ final class Kreosus_Gate {
 					<?php /* translators: %d: the stage number, from 1. */ ?>
 					<strong><?php echo esc_html( sprintf( __( 'Stage %d', 'kreosus' ), $i + 1 ) ); ?></strong><br>
 					<label class="screen-reader-text" for="kreosus-stage-<?php echo (int) $i; ?>-audience"><?php esc_html_e( 'Who can read', 'kreosus' ); ?></label>
-					<select id="kreosus-stage-<?php echo (int) $i; ?>-audience" name="kreosus_stage[<?php echo (int) $i; ?>][audience]">
+					<select id="kreosus-stage-<?php echo (int) $i; ?>-audience" name="kreosus_stage[<?php echo (int) $i; ?>][audience]" style="box-sizing:border-box;max-width:100%">
 						<?php foreach ( $stage_options as $value => $label ) : ?>
 							<option value="<?php echo esc_attr( $value ); ?>" <?php selected( $stage['audience'], $value ); ?>><?php echo esc_html( $label ); ?></option>
 						<?php endforeach; ?>
 					</select>
 					<label class="screen-reader-text" for="kreosus-stage-<?php echo (int) $i; ?>-tier"><?php esc_html_e( 'Tier', 'kreosus' ); ?></label>
-					<select id="kreosus-stage-<?php echo (int) $i; ?>-tier" name="kreosus_stage[<?php echo (int) $i; ?>][tier_id]">
+					<select id="kreosus-stage-<?php echo (int) $i; ?>-tier" name="kreosus_stage[<?php echo (int) $i; ?>][tier_id]" style="box-sizing:border-box;max-width:100%">
 						<option value=""><?php esc_html_e( 'Tier', 'kreosus' ); ?></option>
 						<?php foreach ( $tiers as $tier ) : ?>
 							<option value="<?php echo esc_attr( (string) $tier['id'] ); ?>" <?php selected( isset( $stage['tier_id'] ) ? (string) $stage['tier_id'] : '', (string) $tier['id'] ); ?>><?php echo esc_html( Kreosus_Embeds::tier_label( $tier ) ); ?></option>

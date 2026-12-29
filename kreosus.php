@@ -3,7 +3,7 @@
  * Plugin Name:       Kreosus
  * Plugin URI:        https://kreosus.com/developers
  * Description:       Support buttons, badges and creator cards from Kreosus, Sign in with Kreosus, and posts for your Kreosus supporters.
- * Version:           0.2.2
+ * Version:           0.2.3
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Kreosus
@@ -32,7 +32,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'KREOSUS_VERSION', '0.2.2' );
+define( 'KREOSUS_VERSION', '0.2.3' );
 define( 'KREOSUS_FILE', __FILE__ );
 define( 'KREOSUS_DIR', plugin_dir_path( __FILE__ ) );
 

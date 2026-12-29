@@ -62,7 +62,7 @@ final class Kreosus_Embeds {
 			KREOSUS_VERSION,
 			true
 		);
-		wp_set_script_translations( 'kreosus-blocks', 'kreosus' );
+		wp_set_script_translations( 'kreosus-blocks', 'kreosus', KREOSUS_DIR . 'languages' );
 
 		$creator = array(
 			'type'    => 'string',
@@ -94,6 +94,10 @@ final class Kreosus_Embeds {
 						'type'    => 'string',
 						'default' => 'support',
 					),
+					'lang'    => array(
+						'type'    => 'string',
+						'default' => '',
+					),
 				),
 				'render_callback' => array( __CLASS__, 'render_badge_block' ),
 			)
@@ -106,6 +110,10 @@ final class Kreosus_Embeds {
 				'attributes'      => array(
 					'creator' => $creator,
 					'post'    => array(
+						'type'    => 'string',
+						'default' => '',
+					),
+					'lang'    => array(
 						'type'    => 'string',
 						'default' => '',
 					),
@@ -167,7 +175,7 @@ final class Kreosus_Embeds {
 	}
 
 	/**
-	 * [kreosus_badge creator="slug" type="support|supporters|goal"]
+	 * [kreosus_badge creator="slug" type="support|supporters|goal" lang="tr|en"]
 	 *
 	 * @param array|string $atts Shortcode attributes.
 	 * @return string
@@ -177,15 +185,16 @@ final class Kreosus_Embeds {
 			array(
 				'creator' => '',
 				'type'    => 'support',
+				'lang'    => '',
 			),
 			$atts,
 			'kreosus_badge'
 		);
-		return self::badge( $atts['creator'], $atts['type'] );
+		return self::badge( $atts['creator'], $atts['type'], $atts['lang'] );
 	}
 
 	/**
-	 * [kreosus_card creator="slug" post="123"]
+	 * [kreosus_card creator="slug" post="123" lang="tr|en"]
 	 *
 	 * @param array|string $atts Shortcode attributes.
 	 * @return string
@@ -195,11 +204,12 @@ final class Kreosus_Embeds {
 			array(
 				'creator' => '',
 				'post'    => '',
+				'lang'    => '',
 			),
 			$atts,
 			'kreosus_card'
 		);
-		return self::card( $atts['creator'], $atts['post'] );
+		return self::card( $atts['creator'], $atts['post'], $atts['lang'] );
 	}
 
 	/**
@@ -209,7 +219,7 @@ final class Kreosus_Embeds {
 	 * @return string
 	 */
 	public static function render_button_block( $attributes ) {
-		return self::button( isset( $attributes['creator'] ) ? $attributes['creator'] : '', isset( $attributes['lang'] ) ? $attributes['lang'] : '' );
+		return self::block_wrapper( self::button( isset( $attributes['creator'] ) ? $attributes['creator'] : '', isset( $attributes['lang'] ) ? $attributes['lang'] : '' ) );
 	}
 
 	/**
@@ -219,7 +229,7 @@ final class Kreosus_Embeds {
 	 * @return string
 	 */
 	public static function render_badge_block( $attributes ) {
-		return self::badge( isset( $attributes['creator'] ) ? $attributes['creator'] : '', isset( $attributes['type'] ) ? $attributes['type'] : 'support' );
+		return self::block_wrapper( self::badge( isset( $attributes['creator'] ) ? $attributes['creator'] : '', isset( $attributes['type'] ) ? $attributes['type'] : 'support', isset( $attributes['lang'] ) ? $attributes['lang'] : '' ) );
 	}
 
 	/**
@@ -229,7 +239,27 @@ final class Kreosus_Embeds {
 	 * @return string
 	 */
 	public static function render_card_block( $attributes ) {
-		return self::card( isset( $attributes['creator'] ) ? $attributes['creator'] : '', isset( $attributes['post'] ) ? $attributes['post'] : '' );
+		return self::block_wrapper( self::card( isset( $attributes['creator'] ) ? $attributes['creator'] : '', isset( $attributes['post'] ) ? $attributes['post'] : '', isset( $attributes['lang'] ) ? $attributes['lang'] : '' ) );
+	}
+
+	/**
+	 * A block's markup inside the wrapper the theme lays out, so it keeps the content column.
+	 *
+	 * @param string $html The markup, or ''.
+	 * @return string
+	 */
+	private static function block_wrapper( $html ) {
+		return '' === $html ? '' : '<div ' . get_block_wrapper_attributes() . '>' . $html . '</div>';
+	}
+
+	/**
+	 * The data-lang attribute; none for '', so /embed.js reads the page's language.
+	 *
+	 * @param string $lang tr, en or ''.
+	 * @return string
+	 */
+	private static function lang_attribute( $lang ) {
+		return in_array( $lang, array( 'tr', 'en' ), true ) ? ' data-lang="' . $lang . '"' : '';
 	}
 
 	/**
@@ -244,12 +274,11 @@ final class Kreosus_Embeds {
 		if ( '' === $creator ) {
 			return '';
 		}
-		$lang = in_array( $lang, array( 'tr', 'en' ), true ) ? $lang : '';
 		self::enqueue_embed_script();
 		return sprintf(
 			'<span class="kreosus-embed-slot" data-kreosus-type="button" data-creator="%1$s"%2$s><a class="kreosus-support-link" href="%3$s" target="_blank" rel="noopener">%4$s</a></span>',
 			esc_attr( $creator ),
-			'' === $lang ? '' : ' data-lang="' . esc_attr( $lang ) . '"',
+			self::lang_attribute( $lang ),
 			esc_url( self::creator_url( $creator ) ),
 			esc_html__( 'Support on Kreosus', 'kreosus' )
 		);
@@ -260,15 +289,19 @@ final class Kreosus_Embeds {
 	 *
 	 * @param string $creator The creator's URL name; the connected creator when empty.
 	 * @param string $type    support, supporters or goal.
+	 * @param string $lang    tr, en or '' for the site's language.
 	 * @return string
 	 */
-	public static function badge( $creator, $type = 'support' ) {
+	public static function badge( $creator, $type = 'support', $lang = '' ) {
 		$creator = self::creator( $creator );
 		if ( '' === $creator ) {
 			return '';
 		}
 		$type = in_array( $type, array( 'support', 'supporters', 'goal' ), true ) ? $type : 'support';
-		$src  = Kreosus_Options::base_url() . '/badge/' . rawurlencode( $creator ) . '.svg';
+		if ( ! in_array( $lang, array( 'tr', 'en' ), true ) ) {
+			$lang = 0 === strpos( get_locale(), 'tr' ) ? 'tr' : 'en';
+		}
+		$src = add_query_arg( 'hl', $lang, Kreosus_Options::base_url() . '/badge/' . rawurlencode( $creator ) . '.svg' );
 		if ( 'support' !== $type ) {
 			$src = add_query_arg( 'type', $type, $src );
 		}
@@ -286,9 +319,10 @@ final class Kreosus_Embeds {
 	 *
 	 * @param string $creator The creator's URL name; the connected creator when empty.
 	 * @param string $post    A public post id, or ''.
+	 * @param string $lang    tr, en or '' for the page language.
 	 * @return string
 	 */
-	public static function card( $creator, $post = '' ) {
+	public static function card( $creator, $post = '', $lang = '' ) {
 		$creator = self::creator( $creator );
 		if ( '' === $creator ) {
 			return '';
@@ -297,12 +331,13 @@ final class Kreosus_Embeds {
 		self::enqueue_embed_script();
 		$url = self::creator_url( $creator ) . ( '' === $post ? '' : '/posts/' . $post );
 		return sprintf(
-			'<div class="kreosus-embed-slot kreosus-card-slot" data-kreosus-type="card" data-creator="%1$s"%2$s><a href="%3$s" target="_blank" rel="noopener">%4$s</a></div>',
+			'<div class="kreosus-embed-slot kreosus-card-slot" data-kreosus-type="card" data-creator="%1$s"%2$s%5$s><a href="%3$s" target="_blank" rel="noopener">%4$s</a></div>',
 			esc_attr( $creator ),
 			'' === $post ? '' : ' data-post="' . esc_attr( $post ) . '"',
 			esc_url( $url ),
 			/* translators: %s: the creator's Kreosus URL name. */
-			esc_html( sprintf( __( '%s on Kreosus', 'kreosus' ), $creator ) )
+			esc_html( sprintf( __( '%s on Kreosus', 'kreosus' ), $creator ) ),
+			self::lang_attribute( $lang )
 		);
 	}
 
